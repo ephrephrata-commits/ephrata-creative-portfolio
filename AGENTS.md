@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Portfolio is a single page (src/routes/index.tsx) with anchor sections; scroll reveals use the .reveal class in styles.css. Why: user asked for sections on one site.
