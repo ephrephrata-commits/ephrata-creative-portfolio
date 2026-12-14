@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
-import hero from "@/assets/editorial-desk.jpg.asset.json";
+import portrait from "@/assets/ephrata-portrait.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -76,9 +76,9 @@ function Index() {
       {/* Home */}
       <section id="home" className="relative overflow-hidden bg-blush/40 pt-28">
         <div className="mx-auto grid max-w-7xl items-end gap-10 px-6 pb-16 lg:grid-cols-[1fr_1.1fr] lg:pb-24">
-          <div className="animate-rise relative mx-auto w-full max-w-md lg:mx-0">
+          <div className="animate-rise relative mx-auto w-full max-w-sm sm:max-w-md lg:mx-0 lg:max-w-[34rem]">
             <div className="absolute -left-4 -top-4 h-full w-full rounded-t-full border border-rose" />
-            <img src={hero.url} alt="Ephrata's creative workspace with laptop and roses" fetchPriority="high" width={1104} height={1472} className="relative aspect-[3/4] w-full rounded-t-full object-cover shadow-2xl" />
+            <img src={portrait.url} alt="Portrait of Ephrata Chanyalew Demissie" fetchPriority="high" width={600} height={800} className="relative aspect-[3/4] w-full rounded-t-full object-cover object-top shadow-2xl" />
             <div className="absolute -bottom-6 -right-2 rounded-full bg-primary px-6 py-4 text-center text-primary-foreground shadow-lg">
               <p className="font-serif text-3xl leading-none">3</p>
               <p className="text-[10px] uppercase tracking-[0.2em]">Events organized</p>
